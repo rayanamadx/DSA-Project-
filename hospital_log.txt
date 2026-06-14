@@ -1,0 +1,4 @@
+Normal patient added: ID: 112, Name: Rayan, Severity: 5
+Emergency patient added: ID: 3342, Name: Ali, Severity: 10
+Emergency patient treated: ID: 3342, Name: Ali, Severity: 10
+Undo last patient entry: ID: 3342, Name: Ali, Severity: 10
